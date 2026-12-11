@@ -1,0 +1,14 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Maven / Gradle builds
+target/
+build/
+
+# Logs & local secrets
+*.log
+.env
+application-local.properties
+application-local.yml
