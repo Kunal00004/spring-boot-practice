@@ -1,12 +1,11 @@
-package in.strikes;
+package in.strikes.circular;
 
-import in.strikes.simple.A;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
-public class Main {
+public class CircularMain {
     public static void main(String[] args) {
-        ApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
+        ApplicationContext context = new AnnotationConfigApplicationContext(CircularConfig.class);
         OrderService orderService = context.getBean(OrderService.class);
         orderService.orderPlace();
     }

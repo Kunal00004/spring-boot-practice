@@ -1,4 +1,4 @@
-package in.strikes.simple;
+package in.strikes.circular.simple;
 
 public class A {
     private B b;

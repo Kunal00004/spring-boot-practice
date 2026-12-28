@@ -1,6 +1,5 @@
-package in.strikes;
+package in.strikes.circular;
 
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Configuration;
 
 @Configuration
@@ -17,8 +16,6 @@ public class OrderService {
         //call here
         getOrderDetails(); //call here to avoid C/D
         System.out.println("Order place called...");
-
-
 
     }
     void getOrderDetails() {
