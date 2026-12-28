@@ -12,7 +12,7 @@ public class ScopeConfig {
     public OrderService orderService1(){
         return new OrderService();
     }
-    @Bean("02")
+    @Bean("o2")
     public OrderService orderService2(){
         return new OrderService();
     }

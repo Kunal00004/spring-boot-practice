@@ -14,7 +14,7 @@ public class OrderService {
         System.out.println("OrderService Created");
     }
 
-    public void OrderPlace(){
+    public void orderPlace(){
         paymentService.payment();
         System.out.println("Order Placed");
     }

@@ -9,3 +9,4 @@ Daily Spring Boot, JPA, Security, Microservices, and MySQL hands-on labs & revis
 | 00 | Apache Maven (POM, Dependencies & Lifecycle) | [00-ApacheMaven](./00-ApacheMaven) | Done |
 | 01 | Spring IoC Container & DI | [01-SpringIocContainer](./01-SpringIocContainer) | Done |
 | 02 | Circular Dependency & Bean Scopes | [02-CircularDependencyAndScopes](./02-CircularDependencyAndScopes) | Done |
+| 03 | Spring Bean Lifecycle (`@PostConstruct`, `@PreDestroy`, Aware, Scopes & `@Lazy`) | [03-BeanLifecycle](./03-BeanLifecycle) | Done |

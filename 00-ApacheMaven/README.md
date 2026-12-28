@@ -1,4 +1,4 @@
-mvn -v# Day 0: Apache Maven (Simple & Complete Notes)
+# Day 0: Apache Maven (Simple & Complete Notes)
 
 > **Video Reference:** Coder Army — Spring Boot Full Course #3 (http://www.youtube.com/watch?v=N2EXGMJVwUU)
 

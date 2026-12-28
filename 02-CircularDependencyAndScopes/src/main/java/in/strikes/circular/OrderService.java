@@ -1,8 +1,9 @@
 package in.strikes.circular;
 
 import org.springframework.context.annotation.Configuration;
+import org.springframework.stereotype.Component;
 
-@Configuration
+@Component
 public class OrderService {
 
     private PaymentService paymentService;
