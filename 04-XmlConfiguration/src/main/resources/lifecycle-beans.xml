@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Singleton (default): Created eagerly at startup; init AND cleanup BOTH run -->
+    <bean id="singletonUserService"
+          class="in.strikes.lifecycle.UserService"
+          scope="singleton"
+          init-method="init"
+          destroy-method="cleanup"/>
+
+    <!-- Prototype: Always lazy; created fresh on each getBean(); init runs, cleanup NEVER runs -->
+    <bean id="prototypeUserService"
+          class="in.strikes.lifecycle.UserService"
+          scope="prototype"
+          init-method="init"
+          destroy-method="cleanup"/>
+
+</beans>

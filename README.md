@@ -10,3 +10,4 @@ Daily Spring Boot, JPA, Security, Microservices, and MySQL hands-on labs & revis
 | 01 | Spring IoC Container & DI | [01-SpringIocContainer](./01-SpringIocContainer) | Done |
 | 02 | Circular Dependency & Bean Scopes | [02-CircularDependencyAndScopes](./02-CircularDependencyAndScopes) | Done |
 | 03 | Spring Bean Lifecycle (`@PostConstruct`, `@PreDestroy`, Aware, Scopes & `@Lazy`) | [03-BeanLifecycle](./03-BeanLifecycle) | Done |
+| 04 | Spring XML Configuration (Beans, DI, Scopes, Collections & Lifecycle) | [04-XmlConfiguration](./04-XmlConfiguration) | Done |

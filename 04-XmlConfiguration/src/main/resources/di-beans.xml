@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!--
+        Multiple implementations of PaymentService interface (UPI & Card).
+        No ambiguity error in XML because we explicitly choose which bean ID to inject using ref="..."!
+        (XML also supports primary="true" as an alternative to @Primary.)
+    -->
+    <bean id="upiPaymentService" class="in.strikes.di.payment.UpiPaymentService">
+        <!-- Injecting primitive/String values using 'name' (order does not matter) -->
+        <constructor-arg name="retryCount" value="3"/>
+        <constructor-arg name="paymentMode" value="UPI"/>
+
+        <!--
+            Alternative 1 (Positional order):
+            <constructor-arg value="UPI"/>
+            <constructor-arg value="3"/>
+
+            Alternative 2 (0-based index, order does not matter):
+            <constructor-arg index="0" value="UPI"/>
+            <constructor-arg index="1" value="3"/>
+        -->
+    </bean>
+
+    <bean id="cardPaymentService" class="in.strikes.di.payment.CardPaymentService"/>
+
+    <!-- Constructor Injection using 'ref' (points to another bean's id) -->
+    <bean id="orderService" class="in.strikes.di.OrderService">
+        <constructor-arg ref="upiPaymentService"/>
+    </bean>
+
+    <!-- Setter Injection using <property name="..." ref="..."/> -->
+    <bean id="setterOrderService" class="in.strikes.di.SetterOrderService">
+        <property name="paymentService" ref="cardPaymentService"/>
+    </bean>
+
+</beans>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="userDirectory" class="in.strikes.collections.UserDirectory">
+        <!-- Injecting List<String> using <list> + <value> -->
+        <constructor-arg name="userNames">
+            <list>
+                <value>Kunal</value>
+                <value>Aditya</value>
+                <value>Rohit</value>
+            </list>
+        </constructor-arg>
+
+        <!-- Injecting Set<String> using <set> + <value> (duplicates auto-removed) -->
+        <constructor-arg name="roles">
+            <set>
+                <value>ADMIN</value>
+                <value>DEVELOPER</value>
+                <value>USER</value>
+            </set>
+        </constructor-arg>
+
+        <!-- Injecting Map<String, String> using <map> + <entry key="..." value="..."/> -->
+        <constructor-arg name="userEmails">
+            <map>
+                <entry key="kunal" value="kunal@example.com"/>
+                <entry key="aditya" value="aditya@example.com"/>
+            </map>
+        </constructor-arg>
+    </bean>
+
+</beans>

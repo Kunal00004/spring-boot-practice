@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!--
+        id   : Strictly unique identifier for a bean (camelCase convention).
+               Not mandatory, but omitting id prevents fetching by camelCase name.
+        name : Optional aliases (multiple names separated by commas/spaces).
+        class: Must be the fully qualified class name (package + class).
+    -->
+    <bean id="orderService"
+          name="orderServiceBean, orderServiceAlias"
+          class="in.strikes.basic.OrderService"/>
+
+    <!--
+        Second bean of the SAME class with a different id -> VALID!
+        Spring creates 2 separate singleton objects (1 per BeanDefinition), so constructor runs twice.
+        TRAP: Duplicate id ("orderService") is NOT allowed and crashes startup.
+    -->
+    <bean id="orderService2" class="in.strikes.basic.OrderService"/>
+
+</beans>
