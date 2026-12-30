@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!--
+        POM Inheritance Chain:
+        Your pom.xml -> spring-boot-starter-parent -> spring-boot-dependencies -> Maven Super POM
+        Because of this parent, you do NOT need to specify <version> for Spring Boot starter dependencies!
+    -->
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>4.0.5</version>
+        <relativePath/>
+    </parent>
+
+    <groupId>in.strikes</groupId>
+    <artifactId>05-SpringBootCore</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <java.version>23</java.version>
+    </properties>
+
+    <dependencies>
+        <!--
+            Core Spring Boot starter bundle:
+            Pulls spring-context, spring-boot-autoconfigure, and spring-boot-starter-logging transitively.
+            Notice: NO Tomcat server starts because no web dependency is on the classpath!
+        -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter</artifactId>
+        </dependency>
+
+        <!--
+            LIVE AUTO-CONFIGURATION EXPERIMENT:
+            Uncomment this dependency, reload Maven, and re-run any Application class.
+            With ZERO Java code changes, Spring Boot detects Tomcat on the classpath via @ConditionalOnClass
+            and automatically prints: "Tomcat started on port 8080 (http)"!
+        -->
+        <!--
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+        -->
+    </dependencies>
+
+</project>
