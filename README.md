@@ -12,3 +12,4 @@ Daily Spring Boot, JPA, Security, Microservices, and MySQL hands-on labs & revis
 | 03 | Spring Bean Lifecycle (`@PostConstruct`, `@PreDestroy`, Aware, Scopes & `@Lazy`) | [03-BeanLifecycle](./03-BeanLifecycle) | Done |
 | 04 | Spring XML Configuration (Beans, DI, Scopes, Collections & Lifecycle) | [04-XmlConfiguration](./04-XmlConfiguration) | Done |
 | 05 | Spring Boot Core (`@SpringBootApplication`, `SpringApplication.run` & Auto-Configuration) | [05-SpringBootCore](./05-SpringBootCore) | Done |
+| 06 | Spring Boot Properties (`application.properties`, `@Value`, `@ConfigurationProperties`) & Runner Interfaces | [06-PropertiesAndRunners](./06-PropertiesAndRunners) | Done |
